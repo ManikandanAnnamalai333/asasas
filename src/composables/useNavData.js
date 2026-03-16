@@ -3,9 +3,11 @@ import insurance from '../assets/images/insurance_1.png';
 import mf from '../assets/images/mf_1.png';
 import nps from '../assets/images/Demat_1.png';
 
-export const menuData = [
-  { "mainmenu": "DP", "sub": "Entry", "screen": "Call Alert", "icon": "bell" },
+export const mainMenuCategories = ["DP", "PMI", "MF", "EDTS", "HR", "Insurance"];
 
+export const menuData = [
+  // DP Entries
+  { "mainmenu": "DP", "sub": "Entry", "screen": "Call Alert", "icon": "bell" },
   {
     "mainmenu": "DP",
     "sub": "Entry",
@@ -124,6 +126,16 @@ export const menuData = [
   { "mainmenu": "DP", "sub": "Report", "screen": "EIA A/C OPENING DAYWISE REPORT", "icon": "history" },
   { "mainmenu": "DP", "sub": "Report", "screen": "EIA A/C- WAITING FOR APPLICATION SCANNING", "icon": "print" },
   { "mainmenu": "DP", "sub": "Report", "screen": "KRA Registration Check", "icon": "verified" },
+  { "mainmenu": "DP", "sub": "Entry", "screen": "Demat Account Opening", "icon": "user-plus" },
+  { "mainmenu": "DP", "sub": "Entry", "screen": "Demat Account Closing", "icon": "user-minus" },
+  { "mainmenu": "DP", "sub": "Entry", "screen": "Nomination Registration", "icon": "user-check" },
+  { "mainmenu": "DP", "sub": "Entry", "screen": "Transposition Request", "icon": "exchange-alt" },
+  { "mainmenu": "DP", "sub": "Entry", "screen": "Pledge Creation", "icon": "lock" },
+  { "mainmenu": "DP", "sub": "Entry", "screen": "Pledge Invocation", "icon": "unlock" },
+  { "mainmenu": "DP", "sub": "Entry", "screen": "Demat Request", "icon": "box" },
+  { "mainmenu": "DP", "sub": "Entry", "screen": "Remat Request", "icon": "refresh" },
+
+  // PMI Entries
   { "mainmenu": "PMI", "sub": "Entry", "screen": "Ack Request Entry", "icon": "send" },
   { "mainmenu": "PMI", "sub": "Entry", "screen": "Event Data Entry", "icon": "calendar-plus" },
   { "mainmenu": "PMI", "sub": "Entry", "screen": "Financial Fitness Entry(FFR)", "icon": "heart-fill" },
@@ -204,23 +216,66 @@ export const menuData = [
   { "mainmenu": "PMI", "sub": "Report", "screen": "FD Interest Rate Reports", "icon": "percentage" },
   { "mainmenu": "PMI", "sub": "Report", "screen": "E-Debt/IPO/SGB Entry Status Report", "icon": "bookmark" },
   { "mainmenu": "PMI", "sub": "Report", "screen": "Client Count Report", "icon": "users" },
-  /* --- COURIER --- */
-  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Inward Entry", "icon": "inbox" },
-  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Inward Received Entry", "icon": "check-square" },
-  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Outward Entry/Updation", "icon": "send" },
-  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Outward POD Entry", "icon": "map-marker" },
-  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Return Entry", "icon": "undo" },
-  { "mainmenu": "Courier", "sub": "Entry", "screen": "Outward Billing Entry", "icon": "receipt" },
-  { "mainmenu": "Courier", "sub": "Report", "screen": "Courier Inward Reports", "icon": "file-import" },
-  { "mainmenu": "Courier", "sub": "Report", "screen": "Courier Outward Cancellation", "icon": "trash" },
-  { "mainmenu": "Courier", "sub": "Report", "screen": "Courier Outward Reports", "icon": "file-export" },
-  { "mainmenu": "Courier", "sub": "Report", "screen": "Courier Return/Cancel Reports", "icon": "exclamation-circle" },
+  { "mainmenu": "PMI", "sub": "Entry", "screen": "Project Initiation", "icon": "rocket" },
+  { "mainmenu": "PMI", "sub": "Entry", "screen": "Task Assignment", "icon": "tasks" },
+  { "mainmenu": "PMI", "sub": "Entry", "screen": "Milestone Tracking", "icon": "flag" },
+  { "mainmenu": "PMI", "sub": "Entry", "screen": "Resource Allocation", "icon": "users" },
+  { "mainmenu": "PMI", "sub": "Report", "screen": "Project Dashboard", "icon": "th-large" },
+  { "mainmenu": "PMI", "sub": "Report", "screen": "Resource Utilization", "icon": "chart-pie" },
+  { "mainmenu": "PMI", "sub": "Report", "screen": "Budget vs Actual", "icon": "chart-bar" },
 
-  /* --- NRI --- */
-  { "mainmenu": "NRI", "sub": "Entry", "screen": "Data Acquisition", "icon": "globe" },
-  { "mainmenu": "NRI", "sub": "Report", "screen": "Data Acquisition", "icon": "database" },
+  // MF (Mutual Fund) entries
+  { "mainmenu": "MF", "sub": "Entry", "screen": "MF Purchase Entry", "icon": "shopping-cart" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "MF Redemption Entry", "icon": "external-link" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "MF Switch Entry", "icon": "sync" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "SIP Registration", "icon": "calendar-plus" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "SWP Registration", "icon": "calendar-minus" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "STP Registration", "icon": "calendar-check" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "Folio Creation", "icon": "folder-plus" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "Nomination Entry", "icon": "user" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "PAN KYC Verification", "icon": "id-card" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "Fatca Declaration", "icon": "file-check" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "Lumpsum Entry", "icon": "money-bill" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "Dividend Payout Entry", "icon": "gift" },
+  { "mainmenu": "MF", "sub": "Entry", "screen": "Dividend Reinvestment", "icon": "refresh" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "Portfolio Summary", "icon": "chart-pie" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "Transaction History", "icon": "history" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "SIP Running Report", "icon": "calendar" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "SIP Missed Payment", "icon": "exclamation-circle" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "Capital Gain Statement", "icon": "chart-line" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "Dividend History", "icon": "list" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "Folio Wise Holding", "icon": "database" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "AMC Wise Summary", "icon": "building" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "Category Wise Allocation", "icon": "pie-chart" },
+  { "mainmenu": "MF", "sub": "Report", "screen": "MIS Reports", "icon": "file-pdf" },
 
-  /* --- HR --- */
+  // EDTS (Electronic Data Transfer System) entries
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "File Upload", "icon": "upload" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "Data Mapping", "icon": "sitemap" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "File Validation", "icon": "check-circle" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "Data Transformation", "icon": "sync" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "Schedule Transfer", "icon": "clock" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "SFTP Configuration", "icon": "cog" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "API Endpoint Setup", "icon": "link" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "Data Encryption", "icon": "lock" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "File Format Converter", "icon": "exchange-alt" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "Bulk Data Export", "icon": "file-export" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "Data Compression", "icon": "compress" },
+  { "mainmenu": "EDTS", "sub": "Entry", "screen": "Error Handling Rules", "icon": "exclamation-triangle" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Transfer Log", "icon": "list-alt" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Failed Transfers", "icon": "times-circle" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Success Summary", "icon": "check-square" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Data Integrity Report", "icon": "shield" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Bandwidth Usage", "icon": "signal" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Peak Hours Analysis", "icon": "chart-bar" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "File Size Analytics", "icon": "chart-pie" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Partner Wise Transfer", "icon": "users" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Daily Transfer Summary", "icon": "calendar" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Weekly Comparison", "icon": "chart-line" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Error Trend Analysis", "icon": "trending-down" },
+  { "mainmenu": "EDTS", "sub": "Report", "screen": "Data Quality Score", "icon": "star" },
+
+  // HR Entries
   { "mainmenu": "HR", "sub": "Entry", "screen": "Employee Attendance Entry", "icon": "user-check" },
   { "mainmenu": "HR", "sub": "Entry", "screen": "Employee Internal Transfer Entry", "icon": "users" },
   { "mainmenu": "HR", "sub": "Entry", "screen": "Employee Resigned Entry", "icon": "user-minus" },
@@ -231,6 +286,16 @@ export const menuData = [
   { "mainmenu": "HR", "sub": "Report", "screen": "New Employee Report", "icon": "id-card" },
   { "mainmenu": "HR", "sub": "Report", "screen": "Form-Q Attendance Register", "icon": "book" },
   { "mainmenu": "HR", "sub": "Report", "screen": "Voucher Employee Report", "icon": "ticket" },
+  { "mainmenu": "HR", "sub": "Entry", "screen": "Leave Application", "icon": "calendar" },
+  { "mainmenu": "HR", "sub": "Entry", "screen": "Salary Advance", "icon": "money-bill" },
+  { "mainmenu": "HR", "sub": "Entry", "screen": "Reimbursement Claim", "icon": "wallet" },
+  { "mainmenu": "HR", "sub": "Entry", "screen": "Training Registration", "icon": "book" },
+  { "mainmenu": "HR", "sub": "Entry", "screen": "Appraisal Entry", "icon": "star" },
+  { "mainmenu": "HR", "sub": "Report", "screen": "Leave Balance", "icon": "calendar-check" },
+  { "mainmenu": "HR", "sub": "Report", "screen": "Salary Slip", "icon": "file-pdf" },
+  { "mainmenu": "HR", "sub": "Report", "screen": "Tax Declaration", "icon": "receipt" },
+
+  // Insurance Entries
   { "mainmenu": "Insurance", "sub": "Report", "screen": "Daywise Report", "icon": "calendar" },
   { "mainmenu": "Insurance", "sub": "Entry", "screen": "Fresh Entry", "icon": "plus-circle" },
   { "mainmenu": "Insurance", "sub": "Entry", "screen": "GI Claim Entry", "icon": "medkit" },
@@ -251,7 +316,6 @@ export const menuData = [
   { "mainmenu": "Insurance", "sub": "Report", "screen": "ECS Rejection Report", "icon": "exclamation-triangle" },
   { "mainmenu": "Insurance", "sub": "Report", "screen": "Waiting For InForce Status Report", "icon": "shield" },
   { "mainmenu": "Insurance", "sub": "Entry", "screen": "Waiting For Application Re-Entry Process", "icon": "sync" },
-  { "mainmenu": "Insurance", "sub": "Entry", "screen": "Renewal Entry", "icon": "" },
   { "mainmenu": "Insurance", "sub": "Report", "screen": "Online Ack No", "icon": "tag" },
   { "mainmenu": "Insurance", "sub": "Report", "screen": "IEP Customer ID Policy Wise", "icon": "id-card" },
   { "mainmenu": "Insurance", "sub": "Report", "screen": "Need Analyser Pending", "icon": "search-minus" },
@@ -267,7 +331,30 @@ export const menuData = [
   { "mainmenu": "Insurance", "sub": "Report", "screen": "Waiting for Application Scanning", "icon": "print" },
   { "mainmenu": "Insurance", "sub": "Report", "screen": "Waiting For Audio/Video Upload", "icon": "video" },
   { "mainmenu": "Insurance", "sub": "Report", "screen": "Waiting for Temp. Receipt scanning", "icon": "images" },
+  { "mainmenu": "Insurance", "sub": "Entry", "screen": "Health Insurance Entry", "icon": "heart-fill" },
+  { "mainmenu": "Insurance", "sub": "Entry", "screen": "Motor Insurance Entry", "icon": "car" },
+  { "mainmenu": "Insurance", "sub": "Entry", "screen": "Travel Insurance Entry", "icon": "plane" },
+  { "mainmenu": "Insurance", "sub": "Entry", "screen": "Home Insurance Entry", "icon": "home" },
+  { "mainmenu": "Insurance", "sub": "Entry", "screen": "Term Insurance Entry", "icon": "shield" },
+  { "mainmenu": "Insurance", "sub": "Entry", "screen": "ULIP Entry", "icon": "chart-line" },
 
+  // Courier Entries
+  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Inward Entry", "icon": "inbox" },
+  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Inward Received Entry", "icon": "check-square" },
+  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Outward Entry/Updation", "icon": "send" },
+  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Outward POD Entry", "icon": "map-marker" },
+  { "mainmenu": "Courier", "sub": "Entry", "screen": "Courier Return Entry", "icon": "undo" },
+  { "mainmenu": "Courier", "sub": "Entry", "screen": "Outward Billing Entry", "icon": "receipt" },
+  { "mainmenu": "Courier", "sub": "Report", "screen": "Courier Inward Reports", "icon": "file-import" },
+  { "mainmenu": "Courier", "sub": "Report", "screen": "Courier Outward Cancellation", "icon": "trash" },
+  { "mainmenu": "Courier", "sub": "Report", "screen": "Courier Outward Reports", "icon": "file-export" },
+  { "mainmenu": "Courier", "sub": "Report", "screen": "Courier Return/Cancel Reports", "icon": "exclamation-circle" },
+
+  // NRI Entries
+  { "mainmenu": "NRI", "sub": "Entry", "screen": "Data Acquisition", "icon": "globe" },
+  { "mainmenu": "NRI", "sub": "Report", "screen": "Data Acquisition", "icon": "database" },
+
+  // AlternateChannel Entries
   { "mainmenu": "AlternateChannel", "sub": "Entry", "screen": "SUBSCRIBER CHANGE REQUEST/WITHDRWAL", "icon": "user-edit" },
   { "mainmenu": "AlternateChannel", "sub": "Entry", "screen": "Subscriber Contribution", "icon": "wallet" },
   { "mainmenu": "AlternateChannel", "sub": "Entry", "screen": "Subscriber Inward Entry", "icon": "download" },
@@ -312,57 +399,58 @@ export const menuData = [
   { "mainmenu": "AlternateChannel", "sub": "Report", "screen": "NPS Stage Status Report", "icon": "align-left" },
   { "mainmenu": "AlternateChannel", "sub": "Report", "screen": "PAN-MIS", "icon": "info-circle" },
   { "mainmenu": "AlternateChannel", "sub": "Report", "screen": "PAN-Price Based Link Report Screen", "icon": "external-link" }
-
 ];
 
 export function useNavData() 
 {   
   const menuConfig = {  
-  'DP': { 
-    icon: 'pi pi-wallet', 
-    desc: 'Depository Participant Services' 
-  },
-  'PMI': { 
-    icon: 'pi pi-briefcase', 
-    desc: 'Project Management Intelligence' 
-  },
-  'Insurance': { 
-    icon: 'pi pi-shield', 
-    desc: 'Insurance Inward & Reports' 
-  },
-  'AlternateChannel': { 
-    icon: 'pi pi-sitemap', 
-    desc: 'NPS & Digital Channels' 
-  },
-  'MutualFund': { 
-    icon: 'pi pi-chart-pie', 
-    desc: 'Wealth Management' 
-  },
-  'Courier': { 
-    icon: 'pi pi-box', 
-    desc: 'Logistics & Inward' 
-  },
-  'HR': { 
-    icon: 'pi pi-users', 
-    desc: 'Human Resources' 
-  },
-  'NRI': { 
-    icon: 'pi pi-globe', 
-    desc: 'Non-Resident Indian Services' 
-  }
-};
+    'DP': { 
+      icon: 'pi pi-wallet', 
+      desc: 'Depository Participant Services' 
+    },
+    'PMI': { 
+      icon: 'pi pi-briefcase', 
+      desc: 'Project Management Intelligence' 
+    },
+    'Insurance': { 
+      icon: 'pi pi-shield', 
+      desc: 'Insurance Inward & Reports' 
+    },
+    'AlternateChannel': { 
+      icon: 'pi pi-sitemap', 
+      desc: 'NPS & Digital Channels' 
+    },
+    'MF': { 
+      icon: 'pi pi-chart-pie', 
+      desc: 'Mutual Fund Services' 
+    },
+    'EDTS': { 
+      icon: 'pi pi-file-edit', 
+      desc: 'Electronic Data Transfer System' 
+    },
+    'Courier': { 
+      icon: 'pi pi-box', 
+      desc: 'Logistics & Inward' 
+    },
+    'HR': { 
+      icon: 'pi pi-users', 
+      desc: 'Human Resources' 
+    },
+    'NRI': { 
+      icon: 'pi pi-globe', 
+      desc: 'Non-Resident Indian Services' 
+    }
+  };
 
+  // First, group all menu items by mainmenu
+  const groupedByMainMenu = menuData.reduce((acc, item) => {
+    const { mainmenu, sub, screen, icon } = item;
     
-  const structured = menuData.reduce((acc, item) => {
-       
-    const { mainmenu, sub, screen, icon } = item;         
-
-    if (!acc[mainmenu]) 
-    {
-        acc[mainmenu] = {
+    if (!acc[mainmenu]) {
+      acc[mainmenu] = {
         id: mainmenu.toLowerCase().replace(/\s+/g, '-'),
         label: mainmenu,
-        icon: menuConfig[mainmenu]?.icon || nps,
+        icon: menuConfig[mainmenu]?.icon || Demat,
         desc: menuConfig[mainmenu]?.desc || 'System Module',
         sections: {}
       };
@@ -370,14 +458,13 @@ export function useNavData()
 
     if (!acc[mainmenu].sections[sub]) {
       acc[mainmenu].sections[sub] = {
-        title: `${mainmenu} ${sub}`,
+        title: sub,
         links: []
       };
     }
 
-    // Push the screen into the section
     acc[mainmenu].sections[sub].links.push({
-      t: screen,       
+      t: screen,
       i: icon ? `pi pi-${icon}` : 'pi pi-file',
       path: `/${mainmenu}/${sub}/${screen}`.replace(/\s+/g, '-'),
       slug: screen.toLowerCase().replace(/\s+/g, '-')
@@ -386,16 +473,36 @@ export function useNavData()
     return acc;
   }, {});
 
-  // console.log(structured);
-  
-  // 3. Convert the Object into the final array format
-  const formattedLinks = Object.values(structured).map(m => ({
-    ...m,
-    sections: Object.values(m.sections)
-  }));
-     
-  //  console.log(formattedLinks);
-   
+  // Create an array of main menu items in the specified order
+  const orderedMainMenus = mainMenuCategories.map(category => {
+    // Find the category in groupedByMainMenu (case-insensitive comparison)
+    const foundKey = Object.keys(groupedByMainMenu).find(
+      key => key.toLowerCase() === category.toLowerCase()
+    );
+    
+    if (foundKey && groupedByMainMenu[foundKey]) {
+      const menuItem = groupedByMainMenu[foundKey];
+      return {
+        ...menuItem,
+        sections: Object.values(menuItem.sections)
+      };
+    }
+    return null;
+  }).filter(Boolean); // Remove any null values
+
+  // Also include any other main menus that might not be in mainMenuCategories
+  const otherMenus = Object.keys(groupedByMainMenu)
+    .filter(key => !mainMenuCategories.some(
+      cat => cat.toLowerCase() === key.toLowerCase()
+    ))
+    .map(key => ({
+      ...groupedByMainMenu[key],
+      sections: Object.values(groupedByMainMenu[key].sections)
+    }));
+
+  // Combine ordered menus with other menus
+  const formattedLinks = [...orderedMainMenus, ...otherMenus];
+
   const NAV = [
     {       
       links: formattedLinks
